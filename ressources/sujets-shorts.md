@@ -89,3 +89,6 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 82 | Comment financer un projet sans perdre sa paix | à faire |  |
 | 83 | Pourquoi un budget protège aussi ton mariage | à faire |  |
 | 84 | La prière, le travail et la discipline financière : le véritable équilibre | à faire |  |
+
+## Lots d'actualité (hors banque)
+- Lot 6 (déc. 2026) : `montage/noel-cadeaux-dette/`, `montage/arnaques-fetes/`, `montage/dons-fin-annee/`, `montage/resolutions-financieres/`. L'alternance banque / actualité est décrite dans `CLAUDE.md` ; le prochain lot est tiré de la banque.
