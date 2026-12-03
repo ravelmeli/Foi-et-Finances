@@ -14,7 +14,7 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 7 | Pourquoi certaines dettes commencent par un petit achat | à faire |  |
 | 8 | La Bible et les prêts entre amis | à faire |  |
 | 9 | Faut-il prêter de l’argent à sa famille ? | fait | `montage/preter-famille/` |
-| 10 | Comment dire non aux demandes d’argent | en cours (lot 5) | `montage/dire-non-argent/` |
+| 10 | Comment dire non aux demandes d’argent | fait (lot 5) | `montage/dire-non-argent/` |
 | 11 | L’argent peut-il révéler ton véritable caractère ? | à faire |  |
 | 12 | Pourquoi ton budget doit refléter tes valeurs | à faire | à vérifier : voisin de `besoin-ou-envie` |
 | 13 | Comment gérer un revenu irrégulier avec sagesse | à faire |  |
@@ -35,12 +35,12 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 28 | Comment organiser son argent en trois catégories | à faire |  |
 | 29 | La méthode biblique pour répartir son salaire | à faire |  |
 | 30 | Comment arrêter les petites dépenses répétées | à faire |  |
-| 31 | Les abonnements qui volent ton argent chaque mois | en cours (lot 5) | `montage/abonnements-voleurs/` |
+| 31 | Les abonnements qui volent ton argent chaque mois | fait (lot 5) | `montage/abonnements-voleurs/` |
 | 32 | Pourquoi les promotions te font parfois perdre de l’argent | à faire |  |
 | 33 | Acheter moins cher n’est pas toujours économiser | à faire |  |
 | 34 | Comment résister aux achats impulsifs en ligne | à faire | à vérifier : proche du Short `regle-24h` |
 | 35 | Pourquoi les achats nocturnes sont souvent dangereux | à faire | à vérifier : proche du Short `regle-24h` |
-| 36 | Le piège du « je le mérite bien » | en cours (lot 5) | `montage/je-le-merite-bien/` |
+| 36 | Le piège du « je le mérite bien » | fait (lot 5) | `montage/je-le-merite-bien/` |
 | 37 | Comment éviter de dépenser pour calmer son stress | à faire |  |
 | 38 | La Bible et les achats compulsifs | à faire |  |
 | 39 | Pourquoi la comparaison crée l’insatisfaction financière | à faire | à vérifier : proche du Short `comparaison-finances` |
@@ -63,7 +63,7 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 56 | Comment demander de l’aide quand on est endetté | à faire |  |
 | 57 | La confession et la reconstruction financière | à faire |  |
 | 58 | Comment recommencer après une faillite personnelle | à faire |  |
-| 59 | Dieu peut-il restaurer une situation financière détruite ? | en cours (lot 5) | `montage/dieu-restaurer-finances/` |
+| 59 | Dieu peut-il restaurer une situation financière détruite ? | fait (lot 5) | `montage/dieu-restaurer-finances/` |
 | 60 | Que faire après une mauvaise décision financière ? | à faire |  |
 | 61 | Comment apprendre de ses erreurs d’argent | à faire |  |
 | 62 | Pourquoi la patience est essentielle pour devenir stable | à faire |  |
