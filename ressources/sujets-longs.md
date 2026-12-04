@@ -21,7 +21,7 @@ Règle : à chaque vidéo longue, choisir le sujet restant au plus fort potentie
 | 8 | Ce que la Bible dit sur les riches et les pauvres | What The Bible Says About Rich And Poor People | à faire |  |
 | 9 | Comment gérer l'argent dans le mariage selon la Bible | How To Manage Money In Marriage According To The Bible | fait (n° 2 du cycle 2) | `montage/long-argent-mariage/` |
 | 10 | 7 erreurs financières que les chrétiens doivent arrêter de faire | 7 Financial Mistakes Christians Must Stop Making | en cours (n° 2 du cycle) | `montage/long-7-erreurs-chretiens/` |
-| 11 | Comment augmenter ses revenus sans compromettre ses valeurs | How To Increase Your Income Without Compromising Your Values | à faire |  |
+| 11 | Comment augmenter ses revenus sans compromettre ses valeurs | How To Increase Your Income Without Compromising Your Values | en cours (bank. demandée, cycle 2) | `montage/long-revenus-valeurs/` |
 | 12 | Le chemin biblique de la pauvreté à la stabilité financière | The Biblical Path From Poverty To Financial Stability | à faire |  |
 | 13 | Comment utiliser l'argent sans se laisser maîtriser par lui | How To Use Money Without Letting Money Use You | à faire |  |
 
