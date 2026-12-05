@@ -12,7 +12,7 @@ Règle : à chaque vidéo longue, choisir le sujet restant au plus fort potentie
 | # | Sujet (FR) | Titre d'origine (EN) | Statut | Dossier |
 | --- | --- | --- | --- | --- |
 | 1 | Comment donner la dîme quand on a des difficultés financières | How To Tithe When You’re Struggling Financially | en cours | `montage/long-dime-difficultes/` |
-| 2 | Comment enseigner la gestion de l'argent à ses enfants selon la Bible | How To Teach Your Children About Money Biblically | en cours | `montage/long-argent-enfants/` |
+| 2 | Comment enseigner la gestion de l'argent à ses enfants selon la Bible | How To Teach Your Children About Money Biblically | fait | `montage/long-argent-enfants/` |
 | 3 | La différence biblique entre besoins et envies | The Biblical Difference Between Needs And Wants | à faire |  |
 | 4 | Comment se libérer de la mentalité de pauvreté selon la Bible | How To Break A Poverty Mindset According To The Bible | à faire |  |
 | 5 | Comment investir son argent selon la Bible | How To Invest Money According To The Bible | à faire |  |

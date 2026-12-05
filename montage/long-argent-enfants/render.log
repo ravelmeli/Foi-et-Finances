@@ -1,0 +1,17 @@
+
+◆  Rendering long-argent-enfants → /home/user/Foi-et-Finances/montage/long-argent-enfants/renders/long-argent-enfants.mp4
+   30fps · draft · auto workers (4 cores usable)
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 6 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+
+Checking browser...
+Browser: env
+[INFO] [Render] Pipeline started {"renderJobId":"23976e70-b9f5-45cc-b559-c51e0ea81fa8","platform":"linux","arch":"x64","nodeVersion":"v22.23.5","fps":{"num":30,"den":1},"format":"mp4","quality":"draft","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeout":300000,"browserTimeout":120000,"pageNavigationTimeout":60000,"playerReadyTimeout":45000}
+[INFO] [Render:trace] {"renderJobId":"23976e70-b9f5-45cc-b559-c51e0ea81fa8","phase":"pipeline","status":"checkpoint","elapsedMs":5,"message":"started","format":"mp4","quality":"draft","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeoutMs":300000,"pageNavigationTimeoutMs":60000,"playerReadyTimeoutMs":45000,"requestedWorkers":"auto"}
+[INFO] [Render:trace] {"renderJobId":"23976e70-b9f5-45cc-b559-c51e0ea81fa8","phase":"compile","status":"start","elapsedMs":8,"needsAlpha":false}
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+@hf-progress {"code":"compile","pct":5}
+[WARN] [compile] Audio "voix" (assets/voix.wav) is 554.62s but its data-duration is 569.70s, so the slot is shortened to the media length. Set data-duration to ~554.62s, trim data-media-start, or use a longer/looping source if that isn't intended. {"renderJobId":"23976e70-b9f5-45cc-b559-c51e0ea81fa8"}
