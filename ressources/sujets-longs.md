@@ -1,6 +1,6 @@
 # Banque de sujets longs — Foi et Finances
 
-> **Cycle des vidéos longues (2 banque + 1 actualité) — état au 8 décembre 2026.** Faits : « Argent dans le mariage » (banque), « Revenus et valeurs » (banque, demandée), « Argent et enfants » (banque), « Riches et pauvres » (banque). Actualités déjà faites : « Black Friday et Noël », « Inflation et prix », « Vie chère et hiver », « Incertitude 2027 » (`montage/long-incertitude-2027/`, en cours). **Prochaine vidéo longue : banque (n° 1 « dîme » attend ses audio et planches), puis une seconde de la banque, puis actualité.**
+> **Cycle des vidéos longues (2 banque + 1 actualité) — état au 8 décembre 2026.** Faits : « Argent dans le mariage » (banque), « Revenus et valeurs » (banque, demandée), « Argent et enfants » (banque), « Riches et pauvres » (banque). Actualités déjà faites : « Black Friday et Noël », « Inflation et prix », « Vie chère et hiver », « Incertitude 2027 » (`montage/long-incertitude-2027/`, fait). **Prochaine vidéo longue : banque (n° 1 « dîme » attend ses audio et planches), puis une seconde de la banque, puis actualité.**
 
 
 
