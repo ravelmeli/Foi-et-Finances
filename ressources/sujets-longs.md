@@ -1,8 +1,7 @@
 # Banque de sujets longs — Foi et Finances
 
-> **Compteur du cycle (2 banque + 1 actualité)** : cycle 1 = « dîme » (banque, audio en attente), « 7 erreurs » (banque, fait) puis **actualité : « Vie chère et hiver » (`montage/long-vie-chere-hiver/`, en cours)**. Hors cycle déjà fait : « Black Friday et Noël » (actualité). **Prochain cycle : 2 sujets de la banque, puis 1 sujet d'actualité.**
+> **Cycle des vidéos longues (2 banque + 1 actualité) — état au 8 décembre 2026.** Faits : « Argent dans le mariage » (banque), « Revenus et valeurs » (banque, demandée), « Argent et enfants » (banque), « Riches et pauvres » (banque). Actualités déjà faites : « Black Friday et Noël », « Inflation et prix », « Vie chère et hiver », « Incertitude 2027 » (`montage/long-incertitude-2027/`, en cours). **Prochaine vidéo longue : banque (n° 1 « dîme » attend ses audio et planches), puis une seconde de la banque, puis actualité.**
 
-> **Cycle en cours :** dîme (banque, n° 1) → 7 erreurs (banque, n° 2, rendue) → **inflation et pouvoir d'achat (actualité, n° 3, en cours : `montage/long-inflation-prix/`)**. Ensuite, le cycle recommence : 2 sujets de la banque, puis 1 sujet d'actualité.
 
 
 
