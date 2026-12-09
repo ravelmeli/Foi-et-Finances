@@ -1,6 +1,6 @@
 # Banque de sujets longs — Foi et Finances
 
-> **Cycle des vidéos longues (2 banque + 1 actualité) — état au 8 décembre 2026.** Faits : « Argent dans le mariage » (banque), « Revenus et valeurs » (banque, demandée), « Argent et enfants » (banque), « Riches et pauvres » (banque). Actualités déjà faites : « Black Friday et Noël », « Inflation et prix », « Vie chère et hiver », « Incertitude 2027 » (`montage/long-incertitude-2027/`, fait). **En cours : banque n° 12 « pauvreté → stabilité » (`montage/long-pauvrete-stabilite/`, attend audio + 2 planches H1/H2). Ensuite : banque (n° 1 « dîme » attend ses audio et planches), puis une seconde de la banque, puis actualité.**
+> **Cycle des vidéos longues (2 banque + 1 actualité) — état au 8 décembre 2026.** Faits : « Argent dans le mariage » (banque), « Revenus et valeurs » (banque, demandée), « Argent et enfants » (banque), « Riches et pauvres » (banque). Actualités déjà faites : « Black Friday et Noël », « Inflation et prix », « Vie chère et hiver », « Incertitude 2027 » (`montage/long-incertitude-2027/`, fait). **Fait : banque n° 12 « pauvreté → stabilité » (`montage/long-pauvrete-stabilite/`). Prochaine vidéo longue : banque (n° 1 « dîme » attend ses audio et planches), puis une seconde de la banque, puis actualité.**
 
 
 
@@ -21,7 +21,7 @@ Règle : à chaque vidéo longue, choisir le sujet restant au plus fort potentie
 | 9 | Comment gérer l'argent dans le mariage selon la Bible | How To Manage Money In Marriage According To The Bible | fait (n° 2 du cycle 2) | `montage/long-argent-mariage/` |
 | 10 | 7 erreurs financières que les chrétiens doivent arrêter de faire | 7 Financial Mistakes Christians Must Stop Making | en cours (n° 2 du cycle) | `montage/long-7-erreurs-chretiens/` |
 | 11 | Comment augmenter ses revenus sans compromettre ses valeurs | How To Increase Your Income Without Compromising Your Values | fait (bank. demandée) | `montage/long-revenus-valeurs/` |
-| 12 | Le chemin biblique de la pauvreté à la stabilité financière | The Biblical Path From Poverty To Financial Stability | en cours (bank. demandée) | `montage/long-pauvrete-stabilite/` |
+| 12 | Le chemin biblique de la pauvreté à la stabilité financière | The Biblical Path From Poverty To Financial Stability | fait (bank. demandée) | `montage/long-pauvrete-stabilite/` |
 | 13 | Comment utiliser l'argent sans se laisser maîtriser par lui | How To Use Money Without Letting Money Use You | à faire |  |
 
 ## Remarques de recouvrement avec des vidéos déjà faites
