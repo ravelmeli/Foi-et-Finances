@@ -1,0 +1,14 @@
+# Prompt Nano Banana — Short « Les phrases sur l'argent que tu dois arrêter de répéter »
+
+Même bloc de style et même bonhomme bâton que les autres vidéos. Aucun mot « Bible » dans le prompt. Aucun visage de Dieu ou de Jésus. Aucune marque, aucun logo, aucun chiffre. Les bulles de pensée ne contiennent AUCUN texte (symboles seulement).
+
+## PLANCHE (6 éléments)
+Ordre de découpe : `baton-bulles-negatives`, `baton-nul-decourage`, `baton-jamais-mur`, `baton-coeur-ferme-riches`, `baton-pas-les-moyens`, `baton-apprend-un-pas`.
+
+Utilisation : `baton-bulles-negatives` → accroche et verset ; `baton-nul-decourage` → phrases 1 et 4 ; `baton-jamais-mur` → phrase 2 ; `baton-coeur-ferme-riches` → phrase 3 ; `baton-pas-les-moyens` → phrase 5 ; `baton-apprend-un-pas` → phrase à garder et fin.
+
+```
+Clean minimalist hand-drawn 2D illustration in a clear-line stickman explainer style, thick clean black outlines, flat soft colors, light pastel blue and soft green accents, warm golden coins, plenty of white space. Pure white background, 2048 x 2048 square. Six separate elements arranged in a 3 x 2 grid with generous spacing, each one isolated with no overlap and no background behind it. The stick figures all share the same look: a simple stick figure character with a large perfectly round white head outlined in thick black, minimal face with two small dot eyes, simple eyebrows and a small expressive mouth, thin black line body and limbs, small white rounded feet, no hair. Top left, a stick figure with a tired face standing under a small dark gray cloud made of several tiny speech bubbles, each bubble filled with a small sad scribble symbol and no letters, repeated words weighing on him, a heavy repeated thoughts feeling; top middle, a stick figure slumped on a chair with his head in his hands, a deflated face, a tiny wilted plant on the table, a discouraged feeling; top right, a stick figure standing in front of a tall plain brick wall with a little ladder leaning at the base that he is not using, a hesitant face, a stuck feeling; bottom left, a stick figure with a closed padlock drawn over his chest heart area looking sideways at another stick figure in a nice blue suit, a suspicious face, a closed heart feeling; bottom middle, a stick figure with empty open palms facing up and a small empty purse lying on the floor, a shrug, a small question mark, a no means feeling; bottom right, a stick figure holding a small open notebook and a pencil, one foot stepping onto the first of three small stairs, a determined smile, a tiny simple cross pendant on a thin black cord around the neck, a learning one step at a time feeling. No text, no letters, no numbers, no writing, no dollar signs, no logos, no watermark, no shadows on the background, no photorealism.
+```
+
+Envoyer la planche (PNG ou JPG, fond blanc opaque).

@@ -5,7 +5,7 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 
 | # | Sujet | Statut | Dossier / remarque |
 | --- | --- | --- | --- |
-| 1 | Comment reconnaître une opportunité financière dangereuse | à faire |  |
+| 1 | Comment reconnaître une opportunité financière dangereuse | fait (lot 7) | `montage/opportunite-dangereuse/` |
 | 2 | Dieu bénit-il les affaires malhonnêtes ? | fait | `montage/affaires-malhonnetes/` |
 | 3 | Pourquoi l’argent facile coûte souvent très cher | à faire | à vérifier : voisin de `argent-honnete` |
 | 4 | La différence entre richesse et prospérité biblique | à faire |  |
@@ -19,7 +19,7 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 12 | Pourquoi ton budget doit refléter tes valeurs | à faire | à vérifier : voisin de `besoin-ou-envie` |
 | 13 | Comment gérer un revenu irrégulier avec sagesse | à faire |  |
 | 14 | Le meilleur moment pour commencer à épargner | à faire |  |
-| 15 | Que faire avec une rentrée d’argent inattendue ? | à faire |  |
+| 15 | Que faire avec une rentrée d’argent inattendue ? | fait (lot 7) | `montage/rentree-inattendue/` |
 | 16 | Comment gérer une prime sans tout gaspiller | à faire |  |
 | 17 | La sagesse biblique derrière le fonds d’urgence | à faire |  |
 | 18 | Pourquoi il faut prévoir les mauvais jours | à faire |  |
@@ -56,10 +56,10 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 49 | Pourquoi certaines personnes sabotent leur réussite | à faire |  |
 | 50 | La peur de manquer peut-elle bloquer ta prospérité ? | à faire |  |
 | 51 | Comment guérir d’une mauvaise relation avec l’argent | à faire |  |
-| 52 | Les phrases sur l’argent que tu dois arrêter de répéter | à faire |  |
+| 52 | Les phrases sur l’argent que tu dois arrêter de répéter | fait (lot 7) | `montage/phrases-argent/` |
 | 53 | « Je suis toujours pauvre » : le danger des paroles répétées | à faire | à vérifier : proche du Short `pauvrete-mentalite` |
 | 54 | Comment remplacer la honte financière par la responsabilité | à faire |  |
-| 55 | Pourquoi cacher ses problèmes financiers les aggrave | à faire |  |
+| 55 | Pourquoi cacher ses problèmes financiers les aggrave | fait (lot 7) | `montage/cacher-problemes/` |
 | 56 | Comment demander de l’aide quand on est endetté | à faire |  |
 | 57 | La confession et la reconstruction financière | à faire |  |
 | 58 | Comment recommencer après une faillite personnelle | à faire |  |
