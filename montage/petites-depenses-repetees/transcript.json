@@ -1,0 +1,947 @@
+[
+ {
+  "text": "Un",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "text": "café",
+  "start": 0.1,
+  "end": 0.42
+ },
+ {
+  "text": "par-ci,",
+  "start": 0.42,
+  "end": 1.0
+ },
+ {
+  "text": "une",
+  "start": 1.14,
+  "end": 1.54
+ },
+ {
+  "text": "livraison",
+  "start": 1.54,
+  "end": 2.0
+ },
+ {
+  "text": "par-là,",
+  "start": 2.0,
+  "end": 2.48
+ },
+ {
+  "text": "ce",
+  "start": 2.62,
+  "end": 2.94
+ },
+ {
+  "text": "sont",
+  "start": 2.94,
+  "end": 3.14
+ },
+ {
+  "text": "de",
+  "start": 3.14,
+  "end": 3.3
+ },
+ {
+  "text": "toutes",
+  "start": 3.3,
+  "end": 3.64
+ },
+ {
+  "text": "petites",
+  "start": 3.64,
+  "end": 3.94
+ },
+ {
+  "text": "dépenses.",
+  "start": 3.94,
+  "end": 4.58
+ },
+ {
+  "text": "Et",
+  "start": 4.6,
+  "end": 4.76
+ },
+ {
+  "text": "pourtant,",
+  "start": 4.76,
+  "end": 5.02
+ },
+ {
+  "text": "elles",
+  "start": 5.14,
+  "end": 5.42
+ },
+ {
+  "text": "vident",
+  "start": 5.42,
+  "end": 5.82
+ },
+ {
+  "text": "le",
+  "start": 5.82,
+  "end": 5.92
+ },
+ {
+  "text": "compte",
+  "start": 5.92,
+  "end": 6.12
+ },
+ {
+  "text": "sans",
+  "start": 6.12,
+  "end": 6.36
+ },
+ {
+  "text": "bruit.",
+  "start": 6.36,
+  "end": 6.66
+ },
+ {
+  "text": "Reste",
+  "start": 6.98,
+  "end": 7.42
+ },
+ {
+  "text": "jusqu'au",
+  "start": 7.42,
+  "end": 7.8
+ },
+ {
+  "text": "bout,",
+  "start": 7.8,
+  "end": 7.9
+ },
+ {
+  "text": "cinq",
+  "start": 7.98,
+  "end": 8.38
+ },
+ {
+  "text": "gestes",
+  "start": 8.38,
+  "end": 8.9
+ },
+ {
+  "text": "pour",
+  "start": 8.9,
+  "end": 9.06
+ },
+ {
+  "text": "reprendre",
+  "start": 9.06,
+  "end": 9.54
+ },
+ {
+  "text": "le",
+  "start": 9.54,
+  "end": 9.76
+ },
+ {
+  "text": "contrôle.",
+  "start": 9.76,
+  "end": 9.98
+ },
+ {
+  "text": "Une",
+  "start": 10.36,
+  "end": 10.8
+ },
+ {
+  "text": "petite",
+  "start": 10.8,
+  "end": 11.06
+ },
+ {
+  "text": "dépense",
+  "start": 11.06,
+  "end": 11.56
+ },
+ {
+  "text": "ne",
+  "start": 11.56,
+  "end": 11.66
+ },
+ {
+  "text": "fait",
+  "start": 11.66,
+  "end": 11.84
+ },
+ {
+  "text": "pas",
+  "start": 11.84,
+  "end": 12.0
+ },
+ {
+  "text": "mal,",
+  "start": 12.0,
+  "end": 12.22
+ },
+ {
+  "text": "c'est",
+  "start": 12.34,
+  "end": 12.56
+ },
+ {
+  "text": "la",
+  "start": 12.56,
+  "end": 12.62
+ },
+ {
+  "text": "répétition",
+  "start": 12.62,
+  "end": 13.46
+ },
+ {
+  "text": "qui",
+  "start": 13.46,
+  "end": 13.68
+ },
+ {
+  "text": "coûte.",
+  "start": 13.68,
+  "end": 14.02
+ },
+ {
+  "text": "La",
+  "start": 14.26,
+  "end": 14.7
+ },
+ {
+  "text": "Bible",
+  "start": 14.7,
+  "end": 14.9
+ },
+ {
+  "text": "offre",
+  "start": 14.9,
+  "end": 15.18
+ },
+ {
+  "text": "une",
+  "start": 15.18,
+  "end": 15.28
+ },
+ {
+  "text": "image",
+  "start": 15.28,
+  "end": 15.48
+ },
+ {
+  "text": "étonnante.",
+  "start": 15.48,
+  "end": 16.08
+ },
+ {
+  "text": "Cantique",
+  "start": 16.4,
+  "end": 16.84
+ },
+ {
+  "text": "des",
+  "start": 16.84,
+  "end": 16.94
+ },
+ {
+  "text": "Cantiques,",
+  "start": 16.94,
+  "end": 17.28
+ },
+ {
+  "text": "chapitre",
+  "start": 17.34,
+  "end": 17.74
+ },
+ {
+  "text": "2,",
+  "start": 17.74,
+  "end": 17.9
+ },
+ {
+  "text": "verset",
+  "start": 17.98,
+  "end": 18.32
+ },
+ {
+  "text": "quinze.",
+  "start": 18.32,
+  "end": 18.46
+ },
+ {
+  "text": "« ",
+  "start": 19.04,
+  "end": 19.14
+ },
+ {
+  "text": "Prenez-nous",
+  "start": 19.14,
+  "end": 19.52
+ },
+ {
+  "text": "les",
+  "start": 19.52,
+  "end": 19.64
+ },
+ {
+  "text": "renards,",
+  "start": 19.64,
+  "end": 20.02
+ },
+ {
+  "text": "les",
+  "start": 20.1,
+  "end": 20.42
+ },
+ {
+  "text": "petits",
+  "start": 20.42,
+  "end": 20.84
+ },
+ {
+  "text": "renards",
+  "start": 20.84,
+  "end": 21.34
+ },
+ {
+  "text": "qui",
+  "start": 21.34,
+  "end": 21.5
+ },
+ {
+  "text": "ravagent",
+  "start": 21.5,
+  "end": 21.9
+ },
+ {
+  "text": "les",
+  "start": 21.9,
+  "end": 21.98
+ },
+ {
+  "text": "vignes.",
+  "start": 21.98,
+  "end": 22.28
+ },
+ {
+  "text": "Ce",
+  "start": 22.48,
+  "end": 22.92
+ },
+ {
+  "text": "sont",
+  "start": 22.92,
+  "end": 23.08
+ },
+ {
+  "text": "souvent",
+  "start": 23.08,
+  "end": 23.34
+ },
+ {
+  "text": "les",
+  "start": 23.34,
+  "end": 23.46
+ },
+ {
+  "text": "petits",
+  "start": 23.46,
+  "end": 23.82
+ },
+ {
+  "text": "renards,",
+  "start": 23.82,
+  "end": 24.36
+ },
+ {
+  "text": "pas",
+  "start": 24.36,
+  "end": 24.54
+ },
+ {
+  "text": "les",
+  "start": 24.54,
+  "end": 24.66
+ },
+ {
+  "text": "gros,",
+  "start": 24.66,
+  "end": 24.84
+ },
+ {
+  "text": "qui",
+  "start": 24.92,
+  "end": 25.1
+ },
+ {
+  "text": "abîment",
+  "start": 25.1,
+  "end": 25.4
+ },
+ {
+  "text": "la",
+  "start": 25.4,
+  "end": 25.52
+ },
+ {
+  "text": "vigne.",
+  "start": 25.52,
+  "end": 25.76
+ },
+ {
+  "text": "Voici",
+  "start": 26.22,
+  "end": 26.66
+ },
+ {
+  "text": "cinq",
+  "start": 26.66,
+  "end": 26.94
+ },
+ {
+  "text": "gestes.",
+  "start": 26.94,
+  "end": 27.46
+ },
+ {
+  "text": "1.",
+  "start": 27.46,
+  "end": 28.0
+ },
+ {
+  "text": "Repère-les.",
+  "start": 28.28,
+  "end": 28.84
+ },
+ {
+  "text": "Relis",
+  "start": 29.1,
+  "end": 29.56
+ },
+ {
+  "text": "ton",
+  "start": 29.56,
+  "end": 29.66
+ },
+ {
+  "text": "relevé",
+  "start": 29.66,
+  "end": 30.02
+ },
+ {
+  "text": "du",
+  "start": 30.02,
+  "end": 30.12
+ },
+ {
+  "text": "dernier",
+  "start": 30.12,
+  "end": 30.38
+ },
+ {
+  "text": "mois",
+  "start": 30.38,
+  "end": 30.68
+ },
+ {
+  "text": "et",
+  "start": 30.68,
+  "end": 30.98
+ },
+ {
+  "text": "entoure",
+  "start": 30.98,
+  "end": 31.36
+ },
+ {
+  "text": "ce",
+  "start": 31.36,
+  "end": 31.48
+ },
+ {
+  "text": "qui",
+  "start": 31.48,
+  "end": 31.6
+ },
+ {
+  "text": "revient.",
+  "start": 31.6,
+  "end": 31.94
+ },
+ {
+  "text": "2.",
+  "start": 32.22,
+  "end": 32.68
+ },
+ {
+  "text": "Donne-leur",
+  "start": 32.86,
+  "end": 33.4
+ },
+ {
+  "text": "une",
+  "start": 33.4,
+  "end": 33.54
+ },
+ {
+  "text": "petite",
+  "start": 33.54,
+  "end": 33.9
+ },
+ {
+  "text": "enveloppe,",
+  "start": 33.9,
+  "end": 34.52
+ },
+ {
+  "text": "claire.",
+  "start": 34.54,
+  "end": 34.88
+ },
+ {
+  "text": "Pas",
+  "start": 35.0,
+  "end": 35.38
+ },
+ {
+  "text": "zéro,",
+  "start": 35.38,
+  "end": 35.76
+ },
+ {
+  "text": "mais",
+  "start": 35.78,
+  "end": 35.98
+ },
+ {
+  "text": "une",
+  "start": 35.98,
+  "end": 36.18
+ },
+ {
+  "text": "limite.",
+  "start": 36.18,
+  "end": 36.62
+ },
+ {
+  "text": "3.",
+  "start": 37.02,
+  "end": 37.48
+ },
+ {
+  "text": "Enlève",
+  "start": 37.94,
+  "end": 38.4
+ },
+ {
+  "text": "la",
+  "start": 38.4,
+  "end": 38.54
+ },
+ {
+  "text": "facilité.",
+  "start": 38.54,
+  "end": 39.04
+ },
+ {
+  "text": "Supprime",
+  "start": 39.4,
+  "end": 39.86
+ },
+ {
+  "text": "la",
+  "start": 39.86,
+  "end": 40.0
+ },
+ {
+  "text": "carte",
+  "start": 40.0,
+  "end": 40.2
+ },
+ {
+  "text": "enregistrée",
+  "start": 40.2,
+  "end": 40.7
+ },
+ {
+  "text": "sur",
+  "start": 40.7,
+  "end": 40.84
+ },
+ {
+  "text": "les",
+  "start": 40.84,
+  "end": 40.96
+ },
+ {
+  "text": "sites",
+  "start": 40.96,
+  "end": 41.2
+ },
+ {
+  "text": "et",
+  "start": 41.2,
+  "end": 41.36
+ },
+ {
+  "text": "les",
+  "start": 41.36,
+  "end": 41.44
+ },
+ {
+  "text": "applications.",
+  "start": 41.44,
+  "end": 41.76
+ },
+ {
+  "text": "4.",
+  "start": 42.16,
+  "end": 42.62
+ },
+ {
+  "text": "Remplace",
+  "start": 42.62,
+  "end": 43.08
+ },
+ {
+  "text": "plutôt",
+  "start": 43.08,
+  "end": 43.42
+ },
+ {
+  "text": "que",
+  "start": 43.42,
+  "end": 43.62
+ },
+ {
+  "text": "supprimer.",
+  "start": 43.62,
+  "end": 44.04
+ },
+ {
+  "text": "Un",
+  "start": 44.12,
+  "end": 44.5
+ },
+ {
+  "text": "café",
+  "start": 44.5,
+  "end": 44.76
+ },
+ {
+  "text": "préparé",
+  "start": 44.76,
+  "end": 45.24
+ },
+ {
+  "text": "à",
+  "start": 45.24,
+  "end": 45.28
+ },
+ {
+  "text": "la",
+  "start": 45.28,
+  "end": 45.34
+ },
+ {
+  "text": "maison,",
+  "start": 45.34,
+  "end": 45.56
+ },
+ {
+  "text": "un",
+  "start": 45.68,
+  "end": 45.94
+ },
+ {
+  "text": "repas",
+  "start": 45.94,
+  "end": 46.34
+ },
+ {
+  "text": "simple",
+  "start": 46.34,
+  "end": 46.62
+ },
+ {
+  "text": "prévu",
+  "start": 46.62,
+  "end": 47.02
+ },
+ {
+  "text": "à",
+  "start": 47.02,
+  "end": 47.12
+ },
+ {
+  "text": "l'avance.",
+  "start": 47.12,
+  "end": 47.38
+ },
+ {
+  "text": "5.",
+  "start": 47.8,
+  "end": 48.26
+ },
+ {
+  "text": "Mets",
+  "start": 48.44,
+  "end": 48.9
+ },
+ {
+  "text": "de",
+  "start": 48.9,
+  "end": 48.96
+ },
+ {
+  "text": "côté",
+  "start": 48.96,
+  "end": 49.2
+ },
+ {
+  "text": "le",
+  "start": 49.2,
+  "end": 49.5
+ },
+ {
+  "text": "jour",
+  "start": 49.5,
+  "end": 49.68
+ },
+ {
+  "text": "même",
+  "start": 49.68,
+  "end": 49.92
+ },
+ {
+  "text": "ce",
+  "start": 49.92,
+  "end": 50.12
+ },
+ {
+  "text": "que",
+  "start": 50.12,
+  "end": 50.22
+ },
+ {
+  "text": "tu",
+  "start": 50.22,
+  "end": 50.32
+ },
+ {
+  "text": "viens",
+  "start": 50.32,
+  "end": 50.52
+ },
+ {
+  "text": "d'économiser",
+  "start": 50.52,
+  "end": 51.06
+ },
+ {
+  "text": "pour",
+  "start": 51.06,
+  "end": 51.36
+ },
+ {
+  "text": "le",
+  "start": 51.36,
+  "end": 51.48
+ },
+ {
+  "text": "voir",
+  "start": 51.48,
+  "end": 51.66
+ },
+ {
+  "text": "grandir.",
+  "start": 51.66,
+  "end": 52.18
+ },
+ {
+  "text": "Ce",
+  "start": 52.56,
+  "end": 52.92
+ },
+ {
+  "text": "n'est",
+  "start": 52.92,
+  "end": 53.06
+ },
+ {
+  "text": "pas",
+  "start": 53.06,
+  "end": 53.12
+ },
+ {
+  "text": "de",
+  "start": 53.12,
+  "end": 53.22
+ },
+ {
+  "text": "la",
+  "start": 53.22,
+  "end": 53.24
+ },
+ {
+  "text": "privation,",
+  "start": 53.24,
+  "end": 53.68
+ },
+ {
+  "text": "c'est",
+  "start": 53.74,
+  "end": 54.04
+ },
+ {
+  "text": "de",
+  "start": 54.04,
+  "end": 54.12
+ },
+ {
+  "text": "la",
+  "start": 54.12,
+  "end": 54.14
+ },
+ {
+  "text": "liberté.",
+  "start": 54.14,
+  "end": 54.52
+ },
+ {
+  "text": "Ton",
+  "start": 54.78,
+  "end": 55.14
+ },
+ {
+  "text": "argent",
+  "start": 55.14,
+  "end": 55.46
+ },
+ {
+  "text": "va",
+  "start": 55.46,
+  "end": 55.6
+ },
+ {
+  "text": "là",
+  "start": 55.6,
+  "end": 55.8
+ },
+ {
+  "text": "où",
+  "start": 55.8,
+  "end": 56.14
+ },
+ {
+  "text": "tu",
+  "start": 56.14,
+  "end": 56.26
+ },
+ {
+  "text": "as",
+  "start": 56.26,
+  "end": 56.38
+ },
+ {
+  "text": "décidé",
+  "start": 56.38,
+  "end": 56.82
+ },
+ {
+  "text": "qu'il",
+  "start": 56.82,
+  "end": 57.1
+ },
+ {
+  "text": "aille.",
+  "start": 57.1,
+  "end": 57.32
+ },
+ {
+  "text": "Quelle",
+  "start": 57.8,
+  "end": 58.16
+ },
+ {
+  "text": "petite",
+  "start": 58.16,
+  "end": 58.3
+ },
+ {
+  "text": "dépense",
+  "start": 58.3,
+  "end": 58.7
+ },
+ {
+  "text": "te",
+  "start": 58.7,
+  "end": 58.76
+ },
+ {
+  "text": "coûte",
+  "start": 58.76,
+  "end": 58.96
+ },
+ {
+  "text": "le",
+  "start": 58.96,
+  "end": 59.02
+ },
+ {
+  "text": "plus?",
+  "start": 59.02,
+  "end": 59.34
+ },
+ {
+  "text": "Dis-le",
+  "start": 59.34,
+  "end": 59.84
+ },
+ {
+  "text": "en",
+  "start": 59.84,
+  "end": 59.92
+ },
+ {
+  "text": "commentaire",
+  "start": 59.92,
+  "end": 60.42
+ },
+ {
+  "text": "et",
+  "start": 60.42,
+  "end": 60.64
+ },
+ {
+  "text": "abonne-toi.",
+  "start": 60.64,
+  "end": 61.04
+ },
+ {
+  "text": "Petit",
+  "start": 61.44,
+  "end": 61.8
+ },
+ {
+  "text": "renard",
+  "start": 61.8,
+  "end": 62.06
+ },
+ {
+  "text": "attrapé,",
+  "start": 62.06,
+  "end": 62.44
+ },
+ {
+  "text": "vignes",
+  "start": 62.48,
+  "end": 63.2
+ },
+ {
+  "text": "protégées.",
+  "start": 63.2,
+  "end": 63.64
+ }
+]
