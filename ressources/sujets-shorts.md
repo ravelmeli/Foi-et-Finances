@@ -34,14 +34,14 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 27 | Faut-il garder de l’argent liquide chez soi ? | à faire |  |
 | 28 | Comment organiser son argent en trois catégories | à faire |  |
 | 29 | La méthode biblique pour répartir son salaire | à faire |  |
-| 30 | Comment arrêter les petites dépenses répétées | à faire |  |
+| 30 | Comment arrêter les petites dépenses répétées | fait (lot 9) | `montage/petites-depenses-repetees/` |
 | 31 | Les abonnements qui volent ton argent chaque mois | fait (lot 5) | `montage/abonnements-voleurs/` |
 | 32 | Pourquoi les promotions te font parfois perdre de l’argent | à faire |  |
 | 33 | Acheter moins cher n’est pas toujours économiser | à faire |  |
 | 34 | Comment résister aux achats impulsifs en ligne | à faire | à vérifier : proche du Short `regle-24h` |
 | 35 | Pourquoi les achats nocturnes sont souvent dangereux | à faire | à vérifier : proche du Short `regle-24h` |
 | 36 | Le piège du « je le mérite bien » | fait (lot 5) | `montage/je-le-merite-bien/` |
-| 37 | Comment éviter de dépenser pour calmer son stress | à faire |  |
+| 37 | Comment éviter de dépenser pour calmer son stress | fait (lot 9) | `montage/depenser-pour-le-stress/` |
 | 38 | La Bible et les achats compulsifs | à faire |  |
 | 39 | Pourquoi la comparaison crée l’insatisfaction financière | à faire | à vérifier : proche du Short `comparaison-finances` |
 | 40 | Comment vivre heureux avec moins de choses | à faire |  |
@@ -54,7 +54,7 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 47 | Pourquoi l’argent ne peut pas résoudre tous tes problèmes | à faire |  |
 | 48 | Le vrai prix émotionnel de la richesse | à faire |  |
 | 49 | Pourquoi certaines personnes sabotent leur réussite | à faire |  |
-| 50 | La peur de manquer peut-elle bloquer ta prospérité ? | à faire |  |
+| 50 | La peur de manquer peut-elle bloquer ta prospérité ? | fait (lot 9) | `montage/peur-de-manquer/` |
 | 51 | Comment guérir d’une mauvaise relation avec l’argent | à faire |  |
 | 52 | Les phrases sur l’argent que tu dois arrêter de répéter | fait (lot 7) | `montage/phrases-argent/` |
 | 53 | « Je suis toujours pauvre » : le danger des paroles répétées | à faire | à vérifier : proche du Short `pauvrete-mentalite` |
@@ -81,7 +81,7 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 74 | Faut-il parler d’argent avec ses enfants ? | à faire |  |
 | 75 | 3 leçons financières à enseigner aux enfants | à faire |  |
 | 76 | L’argent de poche peut-il apprendre la responsabilité ? | à faire |  |
-| 77 | Comment éviter les disputes d’argent dans le couple | à faire |  |
+| 77 | Comment éviter les disputes d’argent dans le couple | fait (lot 9) | `montage/disputes-argent-couple/` |
 | 78 | Pourquoi les couples doivent avoir des objectifs communs | à faire |  |
 | 79 | Compte séparé ou compte commun : quelle sagesse ? | fait | `montage/compte-commun-separe/` |
 | 80 | Comment gérer les différences de salaire dans un couple | à faire |  |
