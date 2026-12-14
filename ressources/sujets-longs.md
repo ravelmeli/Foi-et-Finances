@@ -1,6 +1,6 @@
 # Banque de sujets longs — Foi et Finances
 
-> **Cycle des vidéos longues (2 banque + 1 actualité) — état au 8 décembre 2026.** Faits : « Argent dans le mariage » (banque), « Revenus et valeurs » (banque, demandée), « Argent et enfants » (banque), « Riches et pauvres » (banque). Actualités déjà faites : « Black Friday et Noël », « Inflation et prix », « Vie chère et hiver », « Incertitude 2027 » (`montage/long-incertitude-2027/`, fait). **Fait : banque n° 12 « pauvreté → stabilité » (`montage/long-pauvrete-stabilite/`). Prochaine vidéo longue : banque (n° 1 « dîme » attend ses audio et planches), puis une seconde de la banque, puis actualité.**
+> **Cycle des vidéos longues (2 banque + 1 actualité) — état au 8 décembre 2026.** Faits : « Argent dans le mariage » (banque), « Revenus et valeurs » (banque, demandée), « Argent et enfants » (banque), « Riches et pauvres » (banque). Actualités déjà faites : « Black Friday et Noël », « Inflation et prix », « Vie chère et hiver », « Incertitude 2027 » (`montage/long-incertitude-2027/`, fait). **Fait : banque n° 12 « pauvreté → stabilité » (`montage/long-pauvrete-stabilite/`). **Fait : banque n° 1 « dîme » (`montage/long-dime-difficultes/`, déc. 2026).** Prochaine vidéo longue : seconde de la banque (restent à faire : 3, 4, 5, 7, 13), puis actualité.**
 
 
 
@@ -10,7 +10,7 @@ Règle : à chaque vidéo longue, choisir le sujet restant au plus fort potentie
 
 | # | Sujet (FR) | Titre d'origine (EN) | Statut | Dossier |
 | --- | --- | --- | --- | --- |
-| 1 | Comment donner la dîme quand on a des difficultés financières | How To Tithe When You’re Struggling Financially | en cours | `montage/long-dime-difficultes/` |
+| 1 | Comment donner la dîme quand on a des difficultés financières | How To Tithe When You’re Struggling Financially | fait | `montage/long-dime-difficultes/` |
 | 2 | Comment enseigner la gestion de l'argent à ses enfants selon la Bible | How To Teach Your Children About Money Biblically | fait | `montage/long-argent-enfants/` |
 | 3 | La différence biblique entre besoins et envies | The Biblical Difference Between Needs And Wants | à faire |  |
 | 4 | Comment se libérer de la mentalité de pauvreté selon la Bible | How To Break A Poverty Mindset According To The Bible | à faire |  |
