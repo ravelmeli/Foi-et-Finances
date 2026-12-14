@@ -17,7 +17,7 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 10 | Comment dire non aux demandes d’argent | fait (lot 5) | `montage/dire-non-argent/` |
 | 11 | L’argent peut-il révéler ton véritable caractère ? | à faire |  |
 | 12 | Pourquoi ton budget doit refléter tes valeurs | à faire | à vérifier : voisin de `besoin-ou-envie` |
-| 13 | Comment gérer un revenu irrégulier avec sagesse | à faire |  |
+| 13 | Comment gérer un revenu irrégulier avec sagesse | fait (lot 11) | `montage/revenu-irregulier/` |
 | 14 | Le meilleur moment pour commencer à épargner | à faire |  |
 | 15 | Que faire avec une rentrée d’argent inattendue ? | fait (lot 7) | `montage/rentree-inattendue/` |
 | 16 | Comment gérer une prime sans tout gaspiller | à faire |  |
@@ -51,9 +51,9 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 44 | La simplicité volontaire selon les principes bibliques | à faire |  |
 | 45 | Peut-on posséder beaucoup sans être matérialiste ? | à faire |  |
 | 46 | Comment utiliser l’argent sans devenir son esclave | à faire |  |
-| 47 | Pourquoi l’argent ne peut pas résoudre tous tes problèmes | à faire |  |
+| 47 | Pourquoi l’argent ne peut pas résoudre tous tes problèmes | fait (lot 11) | `montage/argent-ne-resout-pas/` |
 | 48 | Le vrai prix émotionnel de la richesse | à faire |  |
-| 49 | Pourquoi certaines personnes sabotent leur réussite | à faire |  |
+| 49 | Pourquoi certaines personnes sabotent leur réussite | fait (lot 11) | `montage/auto-sabotage-financier/` |
 | 50 | La peur de manquer peut-elle bloquer ta prospérité ? | fait (lot 9) | `montage/peur-de-manquer/` |
 | 51 | Comment guérir d’une mauvaise relation avec l’argent | à faire |  |
 | 52 | Les phrases sur l’argent que tu dois arrêter de répéter | fait (lot 7) | `montage/phrases-argent/` |
@@ -62,7 +62,7 @@ Règle : quand on passe aux Shorts, choisir les **4 sujets restants au plus fort
 | 55 | Pourquoi cacher ses problèmes financiers les aggrave | fait (lot 7) | `montage/cacher-problemes/` |
 | 56 | Comment demander de l’aide quand on est endetté | à faire |  |
 | 57 | La confession et la reconstruction financière | à faire |  |
-| 58 | Comment recommencer après une faillite personnelle | à faire |  |
+| 58 | Comment recommencer après une faillite personnelle | fait (lot 11) | `montage/recommencer-apres-chute/` |
 | 59 | Dieu peut-il restaurer une situation financière détruite ? | fait (lot 5) | `montage/dieu-restaurer-finances/` |
 | 60 | Que faire après une mauvaise décision financière ? | à faire |  |
 | 61 | Comment apprendre de ses erreurs d’argent | à faire |  |
